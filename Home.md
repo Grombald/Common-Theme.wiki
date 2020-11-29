@@ -8,4 +8,4 @@ Please see this page for installation instructions: http://o5command-int.wikidot
 **Install instructions:** http://o5command-int.wikidot.com/tech-team:common-theme
 
 
-**License:** The Common Theme is licensed under CC BY-SA 3.0 Unported: (https://creativecommons.org/licenses/by-sa/3.0/)
+**License:** The Common Theme is licensed under CC BY-SA 3.0 Unported: https://creativecommons.org/licenses/by-sa/3.0/
