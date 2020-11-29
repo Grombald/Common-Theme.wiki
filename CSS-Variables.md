@@ -88,6 +88,7 @@ By time, descriptions will be added to the variables.
     --ct_col_footer-link: #fff;
  
 **4 Content area**
+
     --ct_col_page-title: var(--ct_col_h1-txt);
     --ct_col_page-title-border: #bbb;
     --ct_dim_text-indent: 2em;
