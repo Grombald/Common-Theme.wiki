@@ -93,6 +93,29 @@ A demonstration of all standard and additional formatting can be seen here: http
 <br>
 <br>
 
+## Classes for Asian scripts
+
+### .emph
+ 
+**Applicable on:** Unknown
+ 
+**Effects:** Emohiazises a dot.
+
+### .rt
+ 
+**Applicable on:** Unknown
+ 
+**Effects:** Imitates an rt element.
+
+### .ruby
+ 
+**Applicable on:** Unknown
+ 
+**Effects:** Imitates a ruby element.
+
+<br>
+<br>
+
 ## Classes manipulating standard page elements
 
 ### .borderless-tabs
