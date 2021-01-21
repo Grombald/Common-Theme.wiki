@@ -63,7 +63,33 @@ The `1.3.8` in the first import-line is the version number. This will be increme
 
 <br>
 
-## Step 3: After installing
+## Step 3: Fixing your sidebar
+This is not optional. Your mobile sidebar won't work properly without this fix. Make sure you follow this instructions precisely. The correct placement of the added lines is crucial!
+
+* Go to the page containing your sidebar (usually `nav:side`).
+* Find the first line `[[div class="side-block"]]` from the top.
+  * Above it add the line `[[div class="side-bar-container"]]`
+* Find the line `[[a href="#" class="close-menu"]]` at the bottom.
+  * Above it add the line `[[/div]]`
+
+Should look somewhat like this:
+```
+[[div class="side-bar-container"]]
+[[div class="side-block"]]
+
+[...]
+
+[[/div]]
+
+[[a href="#" class="close-menu"]]
+[[image black.png style="z-index:-1; opacity: 0.3;"]]
+[[/a]]
+```
+
+
+<br>
+
+## Step 4: After installing
 * Check if everything works correctly. If not, complain to Grom. Seriously, tell me so I can fix it! :D 
 * Have someone who knows CSS harmonize the several custom themes on your wiki to the CT
 * **Read all pages of this wiki! All of them!**
@@ -71,7 +97,7 @@ The `1.3.8` in the first import-line is the version number. This will be increme
 
 <br>
 
-## Step 4: Updating
+## Step 5: Updating
 * If there is a new release, you are going to be notified about what to change the import-link to. Just change the import-link in your `common:theme` page accordingly. Done.
 * If you subscribe to the stable or latest build, you do not have to do anything but check for bugs after a new release.
 
