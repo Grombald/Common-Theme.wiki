@@ -1,4 +1,4 @@
-**1.2 (Current version)**
+### 1.2 (Current version)
 * Now only available on GitHub
 * Several bugfixes
 
@@ -16,7 +16,7 @@ Add the following to your theme below the other import-lines to install:
 
 ***
 
-**1.1**
+### 1.1
 * Several bugfixes
 
 Added new classes: 
@@ -34,7 +34,7 @@ The indenting can be changed by adding this code and modifying the dimension:
 
 ***
 
-**1.0:**
+### 1.0:
 * Full overhaul, optimization and partly rewrite of the theme
 * Added bugfixes
 * Added modification support
@@ -53,4 +53,5 @@ The indenting can be changed by adding this code and modifying the dimension:
 
 ***
 
-**0.78:** Last pre-optimization release, basically the Revision 78 from SCP-EN's theme http://www.scpwiki.com/component:theme with a few changed dimensions of the interwiki-module
+### 0.78:
+Last pre-optimization release, basically the Revision 78 from SCP-EN's theme http://www.scpwiki.com/component:theme with a few changed dimensions of the interwiki-module
