@@ -74,3 +74,8 @@ The `1.3.8` in the first import-line is the version number. This will be increme
 ## Step 4: Updating
 * If there is a new release, you are going to be notified about what to change the import-link to. Just change the import-link in your `common:theme` page accordingly. Done.
 * If you subscribe to the stable or latest build, you do not have to do anything but check for bugs after a new release.
+
+<br>
+
+## Problems installing the CT?
+* Ask Grom :D 
