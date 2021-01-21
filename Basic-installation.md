@@ -1,0 +1,76 @@
+## Step 1: Prerequisites
+Make sure you read the [Description](https://github.com/Grombald/Common-Theme/wiki/Description) so you know what you are embarking on.
+
+<br>
+
+## Step 2: Installing
+* Go to your branch's theme page `component:theme`
+* Make a backup of the page's source code to a text file on your computer
+* Delete its content (not the page itself, just the content)
+  * Name the edit something like "Switching to the Common Theme :D" so in case things go sideways you can return to that revision without a long search.
+* Replace it with the code below
+  * Change `YOURWIKI` in the second import-line with your wiki's URL prefix
+  * The credits are not required but it is a matter of courtesy to put them in
+* Below the credits, add your own branches' edits if you have any
+  * If you have made many edits to your theme, you may wish to test this before you start
+  * It is advised to have someone who knows CSS look over your edits and harmonize them with the Common Theme, e.g. by using its variables
+* Activate the [optional features](https://github.com/Grombald/Common-Theme/wiki/Optional-features) and [Extensions](https://github.com/Grombald/Common-Theme/wiki/Extensions) that you like.
+
+<br>
+
+### The code
+
+```css
+[[code type="css"]]
+@import url('https://grombald.github.io/Common-Theme/css/min/Sigma-9-Common-Theme-1.3.8.min.css');
+@import url('http://YOURWIKI.wdfiles.com/local--code/credit:style/1');
+ 
+/*
+    SCP Sigma 9 - Common Theme
+    [2021 Wikidot Theme]
+    Created for the SCP Foundation by Aelanna
+    Edited for SCP Foundation by Dr Devan
+    Edited for the German branch by Dr_Grom
+ 
+    Extensions:
+    - Font Awesome 4.3.0 by @davegandy under SIL OFL 1.1 (Font) and MIT License (CSS)
+    - Common Theme, bugfixes, top- and sidebar-mods by Dr_Grom
+    - Support for Asian languages by Nanimono Demonai
+    - Interwiki-module by Resure
+    - Credit-module by C-take, physicslike, sinazugawa Nanimono Demonai, improved by Dr Devan and Boyu12, and adapted by Dr_Grom
+    - Colmod by Boyu12
+*/
+ 
+[[/code]]
+```
+The `1.3.8` in the first import-line is the version number. This will be incremented with a new release, or get a subversion with release of a hotfix. Look in the [Readme](https://github.com/Grombald/Common-Theme/blob/master/README.md) to see the current version number, in case this guide have not been updated after a new release!
+
+<br>
+
+### Autoupdating
+* **Not advised** if you have many customizations or strong use of the Black Highlighter Theme in your wiki, as you will not get to test changes before they are applied, and the BHL compatibilizer is updated with a lower priority than the rest of the theme.
+* If you are sure, replace the first import-line in the above code with one of the following:
+
+**Stable build:** Always loads the last major release.
+```css
+@import url('https://grombald.github.io/Common-Theme/css/min/Sigma-9-Common-Theme-STABLE.css');
+```
+
+**Latest build:** Loads the latest stable release, plus the current WIP version of the next release. May bring new developments earlier, but may also fuck up your wiki.
+```css
+@import url('https://grombald.github.io/Common-Theme/css/min/Sigma-9-Common-Theme-LATEST.css');
+```
+
+<br>
+
+## Step 3: After installing
+* Check if everything works correctly. If not, complain to Grom. Seriously, tell me so I can fix it! :D 
+* Have someone who knows CSS harmonize the several custom themes on your wiki to the CT
+* **Read all pages of this wiki! All of them!**
+* Tell Grom you installed the CT! Then you will be asked about your thoughts for new releases, and if you want you will be pinged on Discord when there are new releases.
+
+<br>
+
+## Step 4: Updating
+* If there is a new release, you are going to be notified about what to change the import-link to. Just change the import-link in your `common:theme` page accordingly. Done.
+* If you subscribe to the stable or latest build, you do not have to do anything but check for bugs after a new release.
