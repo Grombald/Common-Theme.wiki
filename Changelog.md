@@ -1,6 +1,6 @@
 <h2 align="center">Common-Theme Changelog</h2>
 
-**1.3.8 (Current version)**
+**1.2 (Current version)**
 * Now only available on GitHub
 * Several bugfixes
 
@@ -16,7 +16,7 @@ Add the following to your theme below the other import-lines to install:
 @import url('https://grombald.github.io/Common-Theme/css/min/Common-Theme-Extension_Forum-enhancements-1.0.min.css');
 ```
 
-**1.3.7**
+**1.1**
 * Several bugfixes
 
 Added new classes: 
@@ -32,21 +32,21 @@ The indenting can be changed by adding this code and modifying the dimension:
 [[/module]]
 ```
  
-**1.3.6:** Added a missing shadow.
+**1.0.6:** Added a missing shadow.
 
-**1.3.5:** Added a missing variable
+**1.0.5:** Added a missing variable
 
-**1.3.4:** Fixed a bug in the mobile topbar.
+**1.0.4:** Fixed a bug in the mobile topbar.
 
-**1.3.3:** Fixed a bug in the header-text-scaling.
+**1.0.3:** Fixed a bug in the header-text-scaling.
 
-**1.3.2:** Fixed a bug of the image-box
+**1.0.2:** Fixed a bug of the image-box
 
-**1.3.1:** Fixed a bug of the social-media link icons in the sidebar.
+**1.0.1:** Fixed a bug of the social-media link icons in the sidebar.
 
-**1.3:**
+**1.0:**
 * Full overhaul, optimization and partly rewrite of the theme
 * Added bugfixes
 * Added modification support
 
-**1.2:** Last pre-optimization release, basically the Revision 78 from SCP-EN's theme http://www.scpwiki.com/component:theme with a few changed dimensions of the interwiki-module
+**0.78:** Last pre-optimization release, basically the Revision 78 from SCP-EN's theme http://www.scpwiki.com/component:theme with a few changed dimensions of the interwiki-module
