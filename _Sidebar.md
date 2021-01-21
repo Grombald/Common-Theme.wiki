@@ -10,4 +10,5 @@
 
 * <a href="https://github.com/Grombald/Common-Theme/wiki/Documentation" title="Documentation">Documentation</a> <br>
   * <a href="https://github.com/Grombald/Common-Theme/wiki/Variables" title="Variables">Variables</a> <br>
-  * <a href="https://github.com/Grombald/Common-Theme/wiki/Dark mode" title="Classes">Classes</a> <br>
+  * <a href="https://github.com/Grombald/Common-Theme/wiki/Classes" title="Classes">Classes</a> <br>
+  * <a href="https://github.com/Grombald/Common-Theme/wiki/VectorImages" title="(Vector)Images">(Vector)Images</a> <br>
