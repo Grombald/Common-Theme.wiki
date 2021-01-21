@@ -104,4 +104,4 @@ Should look somewhat like this:
 <br>
 
 ## Problems installing the CT?
-* Ask Grom :D 
+* Ask Grom :D (to help you and to enhance this instructions)
