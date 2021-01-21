@@ -7,7 +7,6 @@
 **New features:**
 * Replacement of _all_ menu icons, the header and header-logo with SVG vectorgraphics
 * New Extension: Dark mode
-* Finally finished the Wiki :D 
 * Added "Stable" and "latest" build to subscribe to "automatic updates"
 
 ***
@@ -22,11 +21,8 @@ Added new classes:
 * Classes to imitate a table of contents: *.toc*, *.toc-title* and *.toc-list*
 * A new variant of the content panel class set: White-Paper. Example: http://scp-wiki-de.wikidot.com/task-forces
 
-Added new extension: Forum enhancements
-Add the following to your theme below the other import-lines to install:
-```
-@import url('https://grombald.github.io/Common-Theme/css/min/Common-Theme-Extension_Forum-enhancements-1.0.min.css');
-```
+Added new extension: [Forum enhancements](https://github.com/Grombald/Common-Theme/wiki/Forum-enhancements)
+
 
 ***
 
