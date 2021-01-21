@@ -1,6 +1,6 @@
 ### Documentation
 * [Description](https://github.com/Grombald/Common-Theme/wiki/Description)
-* [Changelog](https://github.com/Grombald/Common-Theme/wiki/Changelog)
+* [Changelog](https://github.com/Grombald/Common-Theme/wiki/Common-Theme-Changelog)
 * [Variables](https://github.com/Grombald/Common-Theme/wiki/Variables)
 * [Classes](https://github.com/Grombald/Common-Theme/wiki/Classes)
 * [(Vector)Images](https://github.com/Grombald/Common-Theme/wiki/VectorImages)
