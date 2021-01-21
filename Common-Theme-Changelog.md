@@ -1,5 +1,19 @@
+### 1.3 (Upcoming)
+* Revised the version counting method
+* Some new variables
+* Several bugfixes
+* Several adjustments to the menu's CSS to make SVG logos possible
+
+**New features:**
+* Replacement of _all_ menu icons, the header and header-logo with SVG vectorgraphics
+* New Extension: Dark mode
+* Finally finished the Wiki :D 
+* Added "Stable" and "latest" build to subscribe to "automatic updates"
+
+***
+
 ### 1.2 (Current version)
-* Now only available on GitHub
+* Moved to GitHub
 * Several bugfixes
 
 Added new classes:
