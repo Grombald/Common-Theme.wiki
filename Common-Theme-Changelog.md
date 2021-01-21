@@ -34,22 +34,22 @@ The indenting can be changed by adding this code and modifying the dimension:
 
 ***
 
-**1.0.6:** Added a missing shadow.
-
-**1.0.5:** Added a missing variable
-
-**1.0.4:** Fixed a bug in the mobile topbar.
-
-**1.0.3:** Fixed a bug in the header-text-scaling.
-
-**1.0.2:** Fixed a bug of the image-box
-
-**1.0.1:** Fixed a bug of the social-media link icons in the sidebar.
-
 **1.0:**
 * Full overhaul, optimization and partly rewrite of the theme
 * Added bugfixes
 * Added modification support
+
+**1.0.1:** Fixed a bug of the social-media link icons in the sidebar.
+
+**1.0.2:** Fixed a bug of the image-box.
+
+**1.0.3:** Fixed a bug in the header-text-scaling.
+
+**1.0.4:** Fixed a bug in the mobile topbar.
+
+**1.0.5:** Added a missing variable.
+
+**1.0.6:** Added a missing shadow.
 
 ***
 
