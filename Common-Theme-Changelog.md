@@ -1,5 +1,3 @@
-<h2 align="center">Common-Theme Changelog</h2>
-
 **1.2 (Current version)**
 * Now only available on GitHub
 * Several bugfixes
@@ -16,6 +14,8 @@ Add the following to your theme below the other import-lines to install:
 @import url('https://grombald.github.io/Common-Theme/css/min/Common-Theme-Extension_Forum-enhancements-1.0.min.css');
 ```
 
+***
+
 **1.1**
 * Several bugfixes
 
@@ -31,7 +31,9 @@ The indenting can be changed by adding this code and modifying the dimension:
 :root { --ct_dim_text-indent: 2em; }
 [[/module]]
 ```
- 
+
+***
+
 **1.0.6:** Added a missing shadow.
 
 **1.0.5:** Added a missing variable
@@ -48,5 +50,7 @@ The indenting can be changed by adding this code and modifying the dimension:
 * Full overhaul, optimization and partly rewrite of the theme
 * Added bugfixes
 * Added modification support
+
+***
 
 **0.78:** Last pre-optimization release, basically the Revision 78 from SCP-EN's theme http://www.scpwiki.com/component:theme with a few changed dimensions of the interwiki-module
