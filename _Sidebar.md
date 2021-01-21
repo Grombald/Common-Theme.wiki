@@ -7,3 +7,7 @@
   * <a href="https://github.com/Grombald/Common-Theme/wiki/BHL-Compatibilizer" title="BHL-Compatibilizer">BHL-Compatibilizer</a> <br>
   * <a href="https://github.com/Grombald/Common-Theme/wiki/Forum enhancements" title="Forum enhancements">Forum enhancements</a> <br>
   * <a href="https://github.com/Grombald/Common-Theme/wiki/Dark mode" title="Dark mode">Dark mode</a> <br>
+
+* <a href="https://github.com/Grombald/Common-Theme/wiki/Documentation" title="Documentation">Documentation</a> <br>
+  * <a href="https://github.com/Grombald/Common-Theme/wiki/Variables" title="Variables">Variables</a> <br>
+  * <a href="https://github.com/Grombald/Common-Theme/wiki/Dark mode" title="Classes">Classes</a> <br>
