@@ -8,6 +8,7 @@
 * Replacement of _all_ menu icons, the header and header-logo with SVG vectorgraphics
 * New Extension: Dark mode
 * Added "Stable" and "latest" build to subscribe to "automatic updates"
+* You can use classes to add the sidebar icons, instead of the images
 
 ***
 
