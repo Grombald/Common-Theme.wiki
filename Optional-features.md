@@ -95,3 +95,46 @@ The first two sections set up the new topbar and prepare it for use. The line st
 <br>
 
 # Sidebar mods
+
+## Collapsibles in the sidebar
+Basically the same as always. 
+
+* Set the argument `folded="yes"` to load the collapsible closed.
+* And `folded="no"` to load it opened.
+* Shall not contain or be contained in `[[div class="heading"]]` elements.
+
+Use code like this to create a collapsible menu:
+```
+[[collapsible show="Collapsible title" hide="Collapsible title" folded="yes"]]
+[[div class="menu-item series"]]
+[[[Link]]]
+[[/div]]
+...
+[[/collapsible]]
+```
+
+* Go to your `component:theme`
+* Add this code to the code-block:
+```
+#side-bar .heading {
+    font-size: 9pt;
+}
+```
+Haven't found a way to automatize this yet.
+
+## Colmod in the sidebar
+Works exactly as always:
+```
+[[include component:coltop show=Colmod title|hide=Colmod title|folded=true]]
+[[div class="menu-item "]]
+[[[Link]]]
+[[/div]]
+...
+[[include component:coltop show=Show more...|hide=Show more...]]
+[[div class="menu-item "]]
+[[[Link]]]
+[[/div]]
+...
+[[include component:colend |nohide=true]]
+[[include component:colend |nohide=true]]
+```
