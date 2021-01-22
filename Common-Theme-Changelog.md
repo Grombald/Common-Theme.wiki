@@ -10,10 +10,13 @@
 * Added "Stable" and "latest" build to subscribe to "automatic updates"
 * You can use classes to add the sidebar icons, instead of the images
 
+**Test this version before you apply it!**
+
 ***
 
 ### 1.2 (Current version)
 * Moved to GitHub
+* Implemented all resources on GitHub. No other external resources anymore.
 * Several bugfixes
 
 Added new classes:
