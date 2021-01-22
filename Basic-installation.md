@@ -63,7 +63,9 @@ The `1.3.8` in the first import-line is the version number. This will be increme
 
 <br>
 
-## Step 3: Fixing your sidebar
+## Step 3: Edits to your sidebar
+
+### Fixing the mobile sidebar
 This is not optional. Your mobile sidebar won't work properly without this fix. Make sure you follow this instructions precisely. The correct placement of the added lines is crucial!
 
 * Go to the page containing your sidebar (usually `nav:side`).
@@ -84,6 +86,50 @@ Should look somewhat like this:
 [[a href="#" class="close-menu"]]
 [[image black.png style="z-index:-1; opacity: 0.3;"]]
 [[/a]]
+```
+
+<br> 
+
+### Switch to vector icons
+While not crucial, it is strongly recommended to apply this modification to use vector images as icons in your sidebar instead of PNG images. Vector images are sharp and crisp in every resolution and look cleaner, also they may reduce loading lag. As Wikidot ist too old to support vector graphics properly we have to go through applying them with CSS.
+
+* Go to your `nav:side` page.
+* In front of each menu item is an embedded image. Take the image's name with out the `.png`
+* Insert the name in the class declaration, separated by a space.
+* Remove the image.
+
+So this:
+```
+[[div class="menu-item"]]
+[[image main.png]][[[joke-scps|Witz-SCPs]]]
+[[/div]]
+```
+becomes this:
+```
+[[div class="menu-item main"]]
+[[[joke-scps|Witz-SCPs]]]
+[[/div]]
+```
+
+If you want to keep certain images or use custom images, you can use both without problem. Just don't add an icon class to the respective item then. You can also create own classes in your theme if you like.
+
+<br>
+
+### Switch to color classes
+Some branches use colored sidebar boxes. For better flexibilty it is strongly advised to switch from styling the box directly in the nav:side article, to use color classes.
+
+* Go to your `nav:side` page.
+* Locate the first line of each respective box.
+* Remove the whole `style="..."` expression.
+* Add the desired color (red, green, blue or yellow) to the boxes' classes.
+
+So for a blue box, this:
+```
+[[div class="side-block" style="background-color: #e5e5ff;"]]
+```
+becomes this:
+```
+[[div class="side-block blue"]]
 ```
 
 
