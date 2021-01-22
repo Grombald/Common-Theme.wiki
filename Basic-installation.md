@@ -1,9 +1,11 @@
-## Step 1: Prerequisites
+<br>
+
+# Step 1: Prerequisites
 Make sure you read the [Description](https://github.com/Grombald/Common-Theme/wiki/Description) so you know what you are embarking on.
 
 <br>
 
-## Step 2: Installing
+# Step 2: Installation
 * Go to your branch's theme page `component:theme`
 * Make a backup of the page's source code to a text file on your computer
 * Delete its content (not the page itself, just the content)
@@ -22,28 +24,28 @@ Make sure you read the [Description](https://github.com/Grombald/Common-Theme/wi
 
 ```css
 [[code type="css"]]
-@import url('https://grombald.github.io/Common-Theme/css/min/Sigma-9-Common-Theme-1.3.8.min.css');
+@import url('https://grombald.github.io/Common-Theme/css/min/Sigma-9-Common-Theme-1.3.min.css');
 @import url('http://YOURWIKI.wdfiles.com/local--code/credit:style/1');
  
-/*
-    SCP Sigma 9 - Common Theme
-    [2021 Wikidot Theme]
-    Created for the SCP Foundation by Aelanna
-    Edited for SCP Foundation by Dr Devan
-    Edited for the German branch by Dr_Grom
- 
+ /*
+    SCP Sigma 9 - Common Theme 1.3
+    [2021 Wikidot Theme - CC BY-SA 3.0]
+    Based on the SCP Sigma 9 theme by Aelanna, Crayne, Dr Devan, anqxyr, DrMagnus and psdnbluesoul
+    Common Theme by Dr_Grom
+    https://github.com/Grombald/Common-Theme
+    
     Extensions:
     - Font Awesome 4.3.0 by @davegandy under SIL OFL 1.1 (Font) and MIT License (CSS)
-    - Common Theme, bugfixes, top- and sidebar-mods by Dr_Grom
     - Support for Asian languages by Nanimono Demonai
     - Interwiki-module by Resure
-    - Credit-module by C-take, physicslike, sinazugawa Nanimono Demonai, improved by Dr Devan and Boyu12, and adapted by Dr_Grom
+    - Credit-module by C-take, physicslike, sinazugawa Nanimono Demonai, improved by Dr Devan and Boyu12, and adapted Dr_Grom
     - Colmod by Boyu12
+    - SVGs url-ified with 7happy7's http://smlt.wikidot.com/7happy7:svg-replace
 */
  
 [[/code]]
 ```
-The `1.3.8` in the first import-line is the version number. This will be incremented with a new release, or get a subversion with release of a hotfix. Look in the [Readme](https://github.com/Grombald/Common-Theme/blob/master/README.md) to see the current version number, in case this guide have not been updated after a new release!
+The `1.3` in the first import-line is the version number. This will be incremented with a new release, or get a subversion with release of a hotfix. Look in the [Readme](https://github.com/Grombald/Common-Theme/blob/master/README.md) to see the current version number, in case this guide have not been updated after a new release!
 
 <br>
 
@@ -63,7 +65,7 @@ The `1.3.8` in the first import-line is the version number. This will be increme
 
 <br>
 
-## Step 3: Edits to your sidebar
+# Step 3: Edits to your sidebar
 
 ### Fixing the mobile sidebar
 This is not optional. Your mobile sidebar won't work properly without this fix. Make sure you follow this instructions precisely. The correct placement of the added lines is crucial!
@@ -163,19 +165,36 @@ There shall be no line breaks and no spaces between the icons.
 
 <br>
 
-## Step 4: After installing
+# Step 4: Updating your Sandbox Theme
+Your Sandbox should have the exact same features that your main Wiki has, so users can try their code properly. Therefore you need to import your theme, then make some adjustments like another logo and header background.
+
+* Repeat Step 2 and 3 of this guide in your Sandbox, with the exception to insert the code below into your Sandbox's `component:theme` page.
+* Replace `YOURWIKI` in the first import-line with your wiki's URL prefix
+* Add any credits and further customizations *below* the import lines.
+  * You do not need to repeat the customizations of your main Wiki's theme here, as you import them in the first line.
+```
+[[code type="css"]]
+@import url('http://YOUR-WIKI.wdfiles.com/local--code/component:theme/1');
+@import url('https://grombald.github.io/Common-Theme/css/min/Sigma-9-Common-Sandbox-Theme-1.1.min.css');
+[[/code]]
+```
+
+<br> 
+
+# Step 5: After installing
 * Check if everything works correctly. If not, complain to Grom. Seriously, tell me so I can fix it! :D 
 * Have someone who knows CSS harmonize the several custom themes on your wiki to the CT
-* **Read all pages of this wiki! All of them!**
+* Check the avialable [optional features](https://github.com/Grombald/Common-Theme/wiki/Optional-features) and [extensions](https://github.com/Grombald/Common-Theme/wiki/Install-extensions) if you haven't already.
+* Read all pages of this wiki! All of them!
 * Tell Grom you installed the CT! Then you will be asked about your thoughts for new releases, and if you want you will be pinged on Discord when there are new releases.
 
 <br>
 
-## Step 5: Updating
+# Step 6: Updating
 * If there is a new release, you are going to be notified about what to change the import-link to. Just change the import-link in your `common:theme` page accordingly. Done.
 * If you subscribe to the stable or latest build, you do not have to do anything but check for bugs after a new release.
 
 <br>
 
-## Problems installing the CT?
+# Problems installing the CT?
 * Ask Grom :D (to help you and to enhance this instructions)
