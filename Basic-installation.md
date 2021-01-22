@@ -104,7 +104,7 @@ So this:
 [[image main.png]][[[joke-scps|Witz-SCPs]]]
 [[/div]]
 ```
-becomes this:
+Becomes this:
 ```
 [[div class="menu-item main"]]
 [[[joke-scps|Witz-SCPs]]]
@@ -127,11 +127,39 @@ So for a blue box, this:
 ```
 [[div class="side-block" style="background-color: #e5e5ff;"]]
 ```
-becomes this:
+Becomes this:
 ```
 [[div class="side-block blue"]]
 ```
 
+<br>
+
+### Unify social media icon size
+Instead of setting the size of each social media icon separately, use a CSS variable to do so.
+The standard icon size is 30px, you can change this via [variables](https://github.com/Grombald/Common-Theme/wiki/Variables).
+
+* Go to your `nav:side` page.
+* Locate the social media block
+* Remove the following expression from each icon's code (in this example with 30px):
+  * style="width:30px; height:30px;"
+* Remove this from above each icon:
+```
+[[div class="menu-item"]]
+[[=]]
+```
+* Remove this from below each icon:
+```
+[[/=]]
+[[/div]]
+```
+* Add the class `side-links` To the Block's class.
+It should look somewhat like this afterwards (note that this example is a blue box):
+```
+[[div class="side-block side-links blue"]]
+[[image discord_icon.png link="http://scp-wiki-de.wikidot.com/chat" title="Chat"]][[image Insta-Icon.png link="https://www.instagram.com/scp_wiki_de/" title="Instagram"]][[image http://scpsandboxde.wdfiles.com/local--files/component%3Atheme/logo.png link="http://scpsandboxde.wikidot.com/" title="Sandbox"]]
+[[/div]]
+```
+There shall be no line breaks and no spaces between the icons.
 
 <br>
 
