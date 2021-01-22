@@ -8,4 +8,4 @@
 ### Installation
 * [Basic installation](https://github.com/Grombald/Common-Theme/wiki/Basic-installation)
 * [Optional features](https://github.com/Grombald/Common-Theme/wiki/Optional-features)
-* [Install extensions](https://github.com/Grombald/Common-Theme/wiki/Extensions)
+* [Install extensions](https://github.com/Grombald/Common-Theme/wiki/Install-extensions)
