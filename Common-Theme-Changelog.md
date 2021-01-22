@@ -5,10 +5,11 @@
 * Several adjustments to the menu's CSS to make SVG logos possible
 
 **New features:**
-* Replacement of _all_ menu icons, the header and header-logo with SVG vectorgraphics
+* Replacement of all menu icons, the header and header-logo with SVG vectorgraphics
 * New Extension: Dark mode
 * Added "Stable" and "latest" build to subscribe to "automatic updates"
 * You can use classes to add the sidebar icons, instead of the images
+* You can also use classes to set the color of sidebar boxes, making them more flexible
 
 **Test this version before you apply it!**
 
