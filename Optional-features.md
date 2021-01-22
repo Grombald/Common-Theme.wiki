@@ -122,6 +122,8 @@ Use code like this to create a collapsible menu:
 ```
 Haven't found a way to automatize this yet.
 
+<br>
+
 ## Colmod in the sidebar
 Works exactly as always:
 ```
