@@ -23,7 +23,7 @@ Be aware that it has not yet been possible to make the BHL and CT 100% compatibl
 ```
 [[include :scp-int-sandbox:menutest:bht-compatibilizer]]
 ```
-If your wiki does not allow external sources for custom themes, you can copy [this page](http://scp-int-sandbox.wikidot.com/menutest:bhl-compatibilizer) to your wiki.
+If your wiki does not allow external sources for custom themes or you want to make fixes or adjustments, you can copy [this page](http://scp-int-sandbox.wikidot.com/menutest:bhl-compatibilizer) to your wiki.
 
 <br>
 
