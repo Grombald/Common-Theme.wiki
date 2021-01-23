@@ -81,3 +81,12 @@ Becomes this:
 ## Dark Mode
 
 [See here](https://github.com/Grombald/Common-Theme/wiki/Install-extensions#dark-mode) For instructions to install the Dark Mode.
+
+<br>
+
+# Update your Sandbox Theme
+* Modiy your Sandbox' `component:theme` with the following line to import the new version of the Sandbox theme:
+```css
+@import url('https://grombald.github.io/Common-Theme/css/min/Sigma-9-Common-Sandbox-Theme-1.1.min.css');
+```
+* Apply the above changes to your sidebar there as well
