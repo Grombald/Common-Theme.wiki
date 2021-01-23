@@ -49,7 +49,7 @@ The Common Theme is a project
 - to provide compatibility for custom themes and exchangeability between different branches
 - to update the Theme at least partly to current standards
 
-Currently it is a one-man project, made without any knowledge in web-design and with procedurally self-taught CSS knowledge. But that is not how it has to be, joining forces to further develop the CT to a modern, versatile and yet flexible and backwards-compatible theme is most welcome.
+Currently it is a one-man project, made without any knowledge in web-design and with procedurally self-taught CSS knowledge. But that is not how it has to be, joining forces to further develop the CT to a modern, versatile and yet flexible and backwards-compatible theme is most welcome, as well as sharing the space for more branch-specific developments.
 
 # Features
 - Bugfixes
