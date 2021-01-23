@@ -1,5 +1,5 @@
 ### Documentation
-* [Description](https://github.com/Grombald/Common-Theme/wiki/Description)
+* [Description/Home](https://github.com/Grombald/Common-Theme/wiki)
 * [Changelog](https://github.com/Grombald/Common-Theme/wiki/Common-Theme-Changelog)
 * [Variables](https://github.com/Grombald/Common-Theme/wiki/Variables)
 * [Classes](https://github.com/Grombald/Common-Theme/wiki/Classes)
