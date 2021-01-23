@@ -1,11 +1,18 @@
-# The Common Theme uses CSS variables.
+# What are CSS variables?
+Variables can be used like variables in maths, just they usually are longer. Instead of putting a value in the CSS, e.g. for a color or a background, you can put a variable. That is especially practical if you want to set multiple things to the same value; you just set them all to the same variable. Changing this value, changes it in each iteration. Variables are given their values like any other property, usually variables are declared in the :root selector, so also in the Common Theme.
 
-## Prefixes
+## How to use variables in custom themes?
+For the untrained CSS user that means, that instead of knowing what a property and a selector are, and instead of finding them in the CSS, they can just copy the variables to their custom theme or CSS module they are working on and change their values by declaring them anew. Most custom themes do little more than recoloring the Sigma-9 theme, for which variables may be enough in some cases, or at least a big enhancement to make things much easier.
+
+If you are making a theme just based on variables, older browsers that do not support them yet will not display it right. 
+
+
+# Prefixes
 All Common Theme variables begin with `--ct` followed by one of the following prefixes to indicate the nature and dimension of the variable:
 
-    _bg_ = Background [color or URL]
-    _brd_ = Border
-    _cnt_ = Content
+    _bg_ = Background [color or URL, belongs to a *background* property]
+    _brd_ = Border [width style color - belongs to a *border* property]
+    _cnt_ = Content [
     _col_ = Color [only color values]
     _dim_ = Dimension
     _fnt_ = Font family
@@ -15,7 +22,7 @@ All Common Theme variables begin with `--ct` followed by one of the following pr
 
 It is advised to use the prefix `_c_` or another custom prefix if you add own variables, to prevent accidentally overlapping variables.
  
-## List of variables and default values
+# List of variables and default values
 By time, descriptions will be added to the variables.
 
 **1 Common**
