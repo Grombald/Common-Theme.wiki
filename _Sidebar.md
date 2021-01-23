@@ -4,6 +4,7 @@
 * [Variables](https://github.com/Grombald/Common-Theme/wiki/Variables)
 * [Classes](https://github.com/Grombald/Common-Theme/wiki/Classes)
 * [(Vector)Images](https://github.com/Grombald/Common-Theme/wiki/VectorImages)
+* [Custom Themes Guide](https://github.com/Grombald/Common-Theme/wiki/Custom-Themes-Guide)
 
 ### Installation
 * [Basic installation](https://github.com/Grombald/Common-Theme/wiki/Basic-installation)
