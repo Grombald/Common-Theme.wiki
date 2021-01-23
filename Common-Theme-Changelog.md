@@ -16,6 +16,7 @@
 ***
 
 ### 1.2 
+Formerly 1.3.8
 * Moved to GitHub
 * Implemented all resources on GitHub. No other external resources anymore.
 * Several bugfixes
@@ -32,6 +33,7 @@ Added new extension: [Forum enhancements](https://github.com/Grombald/Common-The
 ***
 
 ### 1.1
+Formerly 1.3.7
 * Several bugfixes
 
 Added new classes: 
@@ -50,6 +52,7 @@ The indenting can be changed by adding this code and modifying the dimension:
 ***
 
 ### 1.0:
+Formerly 1.3
 * Full overhaul, optimization and partly rewrite of the theme
 * Added bugfixes
 * Added modification support
@@ -69,4 +72,4 @@ The indenting can be changed by adding this code and modifying the dimension:
 ***
 
 ### 0.78:
-Last pre-optimization release, basically the Revision 78 from SCP-EN's theme http://www.scpwiki.com/component:theme with a few changed dimensions of the interwiki-module
+Formerly 1.2. Last pre-optimization release, basically the Revision 78 from SCP-EN's theme http://www.scpwiki.com/component:theme with a few changed dimensions of the interwiki-module
