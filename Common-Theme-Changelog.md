@@ -1,4 +1,4 @@
-### 1.3 (Upcoming)
+### 1.3 (Current version)
 * Revised the version counting method
 * Some new variables
 * Several bugfixes
@@ -15,7 +15,7 @@
 
 ***
 
-### 1.2 (Current version)
+### 1.2 
 * Moved to GitHub
 * Implemented all resources on GitHub. No other external resources anymore.
 * Several bugfixes
