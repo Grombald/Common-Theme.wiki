@@ -3,6 +3,8 @@
 
 For instructions how to install the Common Theme [see here](https://github.com/Grombald/Common-Theme/wiki/Basic-installation).
 
+Notice that the version numbering has changed. Version 1.2 was 1.3.8 before. 1.1 was 1.3.7. What is now 1.3 would have been 1.3.9. 
+
 <br>
 
 ## Update the theme link
