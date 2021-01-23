@@ -172,7 +172,7 @@ Your Sandbox should have the exact same features that your main Wiki has, so use
 * Replace `YOURWIKI` in the first import-line with your wiki's URL prefix
 * Add any credits and further customizations *below* the import lines.
   * You do not need to repeat the customizations of your main Wiki's theme here, as you import them in the first line.
-```
+```css
 [[code type="css"]]
 @import url('http://YOUR-WIKI.wdfiles.com/local--code/component:theme/1');
 @import url('https://grombald.github.io/Common-Theme/css/min/Sigma-9-Common-Sandbox-Theme-1.1.min.css');
