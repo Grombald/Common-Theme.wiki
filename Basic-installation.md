@@ -193,6 +193,7 @@ Your Sandbox should have the exact same features that your main Wiki has, so use
 # Step 6: Updating
 * If there is a new release, you are going to be notified about what to change the import-link to. Just change the import-link in your `common:theme` page accordingly. Done.
 * If you subscribe to the stable or latest build, you do not have to do anything but check for bugs after a new release.
+  * Unless an update requires you to do more changes to your wiki, like updating from 1.2 to 1.3.
 
 <br>
 
