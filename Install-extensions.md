@@ -77,7 +77,7 @@ There are two ways to implement the light switch. One is a big round button that
 #login-status {right: 60px;}
 [[/module]]
 [[div class="ct-theme-switch"]]
-[[module listPages pagetype="*" category="-nav -forum" limit="1" range="."]]
+[[module listPages pagetype="*" category="-nav" limit="1" range="."]]
 [[div class="dark-mode"]]
 [[a href="%%link%%/theme_fullname/theme:ct_dark" class="fa fa-lightbulb-o"]]@@@@[[/a]]
 [[/div]]
