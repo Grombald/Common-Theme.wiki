@@ -66,3 +66,4 @@ Currently it is a one-man project, made without any knowledge in web-design and 
 # Known issues
 - There is currently no full compatibility with the Black Highlighter theme and especially its sub-themes.
 - After installation, custom themes may be bugged and need to be updated. Especially when you have made lots of customizations to your theme (unless they are already implemented in the CT)
+- The Dark Mode does not work in the forums. This is caused by Wikidot's forums as well as the Dark Mode relying on the pages' URL.
