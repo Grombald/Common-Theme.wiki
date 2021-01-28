@@ -38,6 +38,21 @@ This extension adds a light switch to Wikidot. Unfortunately you have to turn th
 [[/module]]
 ```
 
+### The theme in the sandbox
+* Create the page `theme:ct-dark` in your wiki with the content:
+```css
+[[module css]]
+@import url('https://grombald.github.io/Common-Theme/css/min/Common-Theme-Dark-Mode-1.0.min.css');
+:root {
+    --ct_bg_header-image: url('https://grombald.github.io/Common-Theme/svg/body_bg_dark-sandbox.svg');
+    --ct_col_searchbox-gradient-1: #062820;
+    --ct_col_searchbox-gradient-2: #025647;
+    --ct_col_searchbox-gradient-3: #127967;
+    --ct_col_searchbox-gradient-4: #1B8875;
+}
+[[/module]]
+```
+
 <br>
 
 ### The light switch
