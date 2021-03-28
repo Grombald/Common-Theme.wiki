@@ -22,12 +22,12 @@ Notice that the version numbering has changed. Version 1.2 was 1.3.8 before. 1.1
 
 **Stable build:** Always loads the last major release.
 ```css
-@import url('https://grombald.github.io/Common-Theme/css/min/Sigma-9-Common-Theme-STABLE.css');
+@import url('https://grombald.github.io/Common-Theme/css/Sigma-9-Common-Theme-STABLE.css');
 ```
 
 **Latest build:** Loads the latest stable release, plus the current WIP version of the next release. May bring new developments earlier, but may also fuck up your wiki.
 ```css
-@import url('https://grombald.github.io/Common-Theme/css/min/Sigma-9-Common-Theme-LATEST.css');
+@import url('https://grombald.github.io/Common-Theme/css/Sigma-9-Common-Theme-LATEST.css');
 ```
 
 <br>
