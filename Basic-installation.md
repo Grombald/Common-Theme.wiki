@@ -1,7 +1,7 @@
 <br>
 
 # Step 1: Prerequisites
-Make sure you read the [Description](https://github.com/Grombald/Common-Theme/wiki/Description) so you know what you are embarking on.
+Make sure you read the [Description](https://github.com/Grombald/Common-Theme/wiki/wiki) so you know what you are embarking on.
 
 <br>
 
