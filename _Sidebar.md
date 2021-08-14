@@ -1,12 +1,12 @@
 ### Documentation
 * [Description/Home](https://github.com/Grombald/Common-Theme/wiki)
 * [Changelog](https://github.com/Grombald/Common-Theme/wiki/Common-Theme-Changelog)
-* [Variables](https://github.com/Grombald/Common-Theme/wiki/Variables)
 * [Roadmap](https://github.com/Grombald/Common-Theme/projects/1) (Projects)
-<!-- * [Classes](https://github.com/Grombald/Common-Theme/wiki/Classes)
-* [(Vector)Images](https://github.com/Grombald/Common-Theme/wiki/VectorImages)
-* [Custom Themes Guide](https://github.com/Grombald/Common-Theme/wiki/Custom-Themes-Guide) -->
 
+### Documentation
+* [Variables](https://github.com/Grombald/Common-Theme/wiki/Variables)
+* [Classes](https://github.com/Grombald/Common-Theme/wiki/Classes)
+* [Custom Themes Guide](https://github.com/Grombald/Common-Theme/wiki/Custom-Themes-Guide)
 
 ### Installation
 * [Basic installation](https://github.com/Grombald/Common-Theme/wiki/Basic-installation)
