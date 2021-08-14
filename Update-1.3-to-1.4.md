@@ -153,7 +153,7 @@ These changes are required for the Dark Mode to work in version 1.4
 ### Update your Sandbox' Dark Mode
 * Modiy your Sandbox' `theme:ct-dark` with the following lines to import the Sandbox version of the Dark Mode:
 ```css
-@import url('http://YOUR-WIKI.wdfiles.com/local--code/theme:ct-dark');
+@import url('https://grombald.github.io/Common-Theme/css/Common-Theme-Dark-Mode-1.1.css');
 @import url('https://grombald.github.io/Common-Theme/css/Common-Theme-Dark-Mode-Sandbox-1.0.css'); 
 ```
 
