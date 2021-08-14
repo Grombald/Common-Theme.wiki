@@ -16,17 +16,6 @@ That's it :p
 
 <br> 
 
-# Black Highlighter Theme - Compatibilizer
-Be aware that it has not yet been possible to make the BHL and CT 100% compatible, and that is probably not really possible as both are developed individually and the BHL has a huge amount of subvariants. The Compatibilizer may not always be up to date, but currently it is the best way to use the BHL theme on CT wikis.
-
-* In each article that uses the BHL Theme, insert this code *under* the include-module of the BHL theme, but *above* further themes.
-```
-[[include :scp-int-sandbox:menutest:bht-compatibilizer]]
-```
-If your wiki does not allow external sources for custom themes or you want to make fixes or adjustments, you can copy [this page](http://scp-int-sandbox.wikidot.com/menutest:bhl-compatibilizer) to your wiki.
-
-<br>
-
 # Dark mode
 This extension adds a light switch to Wikidot. Unfortunately you have to turn the light off again every time you load a page, and it doesn't turn custom themes dark. It only works on browsers that support CSS variables. The light switch is not shown on browsers that do not.
 
