@@ -13,3 +13,4 @@
 * [Optional features](https://github.com/Grombald/Common-Theme/wiki/Optional-features)
 * [Install extensions](https://github.com/Grombald/Common-Theme/wiki/Install-extensions)
 * [Update to 1.3](https://github.com/Grombald/Common-Theme/wiki/Update-1.2-to-1.3)
+* [Update to 1.4](https://github.com/Grombald/Common-Theme/wiki/Update-1.3-to-1.4)
