@@ -23,22 +23,17 @@ This extension adds a light switch to Wikidot. Unfortunately you have to turn th
 * Create the page `theme:ct-dark` in your wiki with the content:
 ```css
 [[module css]]
-@import url('https://grombald.github.io/Common-Theme/css/min/Common-Theme-Dark-Mode-1.0.min.css');
+@import url('https://grombald.github.io/Common-Theme/css/min/Common-Theme-Dark-Mode-1.1.min.css');
 [[/module]]
 ```
 
 ### The theme in the sandbox
 * Create the page `theme:ct-dark` in your wiki with the content:
+* Wherein you have to replace YOUR-WIKI with the subdomain of your wiki's URL (the stuff before the `.wikidot.com`)
 ```css
 [[module css]]
-@import url('https://grombald.github.io/Common-Theme/css/min/Common-Theme-Dark-Mode-1.0.min.css');
-:root {
-    --ct_bg_header-image: url('https://grombald.github.io/Common-Theme/svg/body_bg_dark-sandbox.svg');
-    --ct_col_searchbox-gradient-1: #062820;
-    --ct_col_searchbox-gradient-2: #025647;
-    --ct_col_searchbox-gradient-3: #127967;
-    --ct_col_searchbox-gradient-4: #1B8875;
-}
+@import url('https://grombald.github.io/Common-Theme/css/Common-Theme-Dark-Mode-1.1.css');
+@import url('https://grombald.github.io/Common-Theme/css/Common-Theme-Dark-Mode-Sandbox-1.0.css'); 
 [[/module]]
 ```
 
@@ -60,16 +55,18 @@ There are two ways to implement the light switch. One is a big round button that
 * In front of the menus, but still inside the div containing that topbar, place this code:
   * For example right below the line `[[div class="top-bar"]]`
 ```
-[[div class="ct-theme-switch inline-switch"]]
+[[ul_ class="ct-inline-theme-switch"]]
+[[li class="ct-theme-switch inline-switch"]]
 [[module listPages pagetype="*" category="-nav -forum" limit="1" range="."]]
-[[div class="dark-mode"]]
-[[a href="%%link%%/theme_fullname/theme:ct_dark" class="fa fa-lightbulb-o"]]@@@@[[/a]]
+[[div_ class="dark-mode"]]
+[[a href="%%link%%/theme_fullname/theme:ct_dark-testing" class="fa fa-lightbulb-o"]]@@@@[[/a]]
 [[/div]]
-[[div class="light-mode"]]
+[[div_ class="light-mode"]]
 [[a href="%%link%%/#" class="fa fa-lightbulb-o"]]@@@@[[/a]]
 [[/div]]
 [[/module]]
-[[/div]]
+[[/li]]
+[[/ul]]
 ```
 
 #### Round button variant
@@ -80,14 +77,14 @@ There are two ways to implement the light switch. One is a big round button that
 [[module css]]
 #login-status {right: 60px;}
 [[/module]]
-[[div class="ct-theme-switch"]]
-[[module listPages pagetype="*" category="-nav" limit="1" range="."]]
-[[div class="dark-mode"]]
-[[a href="%%link%%/theme_fullname/theme:ct_dark" class="fa fa-lightbulb-o"]]@@@@[[/a]]
+[[div_ class="ct-theme-switch"]]
+[[module listPages pagetype="*" category="-nav -forum" limit="1" range="."]]
+[[div_ class="dark-mode"]]
+[[a href="%%link%%/theme_fullname/theme:ct-dark-testing" class="fa fa-lightbulb-o"]]@@@@[[/a]]
 [[/div]]
-[[div class="light-mode"]]
+[[div_ class="light-mode"]]
 [[a href="%%link%%/#" class="fa fa-lightbulb-o"]]@@@@[[/a]]
 [[/div]]
 [[/module]]
-[[/div]] 
+[[/div]]
 ```
