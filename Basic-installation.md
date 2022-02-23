@@ -40,6 +40,7 @@ Make sure you read the [Description](https://github.com/Grombald/Common-Theme/wi
     - Interwiki-module by Resure
     - Credit-module by C-take, physicslike, sinazugawa Nanimono Demonai, improved by Dr Devan and Boyu12, and adapted Dr_Grom
     - Colmod by Boyu12
+    - Dark Mode switch by Vizlox
     - SVGs url-ified with 7happy7's http://smlt.wikidot.com/7happy7:svg-replace
 */
  
